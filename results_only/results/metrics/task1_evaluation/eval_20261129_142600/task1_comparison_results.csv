@@ -1,0 +1,5 @@
+Model,MeDAL Accuracy,Indian 100 Accuracy,Coverage,Evaluation Notes
+Rule-based,Unavailable,100.0%,100.0%,medal: dataset missing
+Qwen 1.5B base,Unavailable,Unavailable,Unavailable,Not run locally (pass --run-models with weights/GPU); medal: dataset missing
+Larger model (Qwen 7B),Unavailable,Unavailable,Unavailable,Not run locally (pass --run-models with weights/GPU); medal: dataset missing
+Qwen 1.5B fine-tuned,Unavailable,Unavailable,Unavailable,Task 1 LoRA adapter not trained/found in models/task1_adapter/; medal: dataset missing

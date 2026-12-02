@@ -1,0 +1,5 @@
+Model,MeDAL Accuracy,Indian 100 Accuracy,Coverage,Evaluation Notes
+Rule-based (Model A),Unavailable,100.0%,100.0%,medal: dataset missing
+Qwen2.5-1.5B-Instruct base (Model B),Unavailable,Unavailable,Unavailable,Model weights not loaded locally (pass --run-models with weights/GPU).; medal: dataset missing
+Qwen2.5-7B-Instruct larger (Model C),Unavailable,Unavailable,Unavailable,Model weights not loaded locally (pass --run-models with weights/GPU).; medal: dataset missing
+Qwen2.5-1.5B-Instruct + Task 1 LoRA (Model D),Unavailable,Unavailable,Unavailable,Adapter weights/config not found in C:\GitHub\HealthcareSLM\models\task1_adapter (Phase 8 training has not been executed yet).; medal: dataset missing

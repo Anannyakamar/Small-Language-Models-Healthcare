@@ -1,0 +1,22 @@
+{
+  "dataset_name": "Medical References (ICD10, RxNorm, WHO, ICMR, MoHFW)",
+  "status": "not_downloaded",
+  "generated_at_utc": "2026-12-02T18:03:53.394677+00:00",
+  "source_location": "/content/HealthcareSLM-main/data/raw/References",
+  "original_record_count": 0,
+  "valid_record_count": 0,
+  "invalid_record_count": 0,
+  "missing_value_counts": {},
+  "exact_duplicate_count": 0,
+  "whitespace_normalized_duplicate_count": 0,
+  "case_normalized_duplicate_count": 0,
+  "near_duplicate_pairs_count": 0,
+  "records_flagged_for_review": 0,
+  "cleaning_operations_performed": [
+    "Inspected References subdirectories; no files found."
+  ],
+  "output_files": [],
+  "warnings_and_limitations": [
+    "No reference documents found under data/raw/References/. Manual downloads pending."
+  ]
+}

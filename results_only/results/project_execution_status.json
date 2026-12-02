@@ -1,0 +1,41 @@
+{
+  "audit_date_utc": "2026-11-29T17:12:00+00:00",
+  "project": "HealthcareSLM — An On-Premise Clinical Documentation Assistant",
+  "fixed_base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "overall_project_status": "PARTIALLY COMPLETE",
+  "unit_test_evidence": {
+    "command": "python -m unittest discover -s tests -v",
+    "total_tests": 41,
+    "passed": 40,
+    "failed": 0,
+    "skipped": 1,
+    "skipped_reason": "test_optional_live_tokenizer_load skipped unless RUN_MODEL_INTEGRATION_TEST=1"
+  },
+  "phases": [
+    {"phase": 1, "name": "Project setup", "status": "COMPLETE", "evidence": "Directory tree, .gitignore, requirements.txt, demo.py, modular stubs."},
+    {"phase": 2, "name": "Dataset collection and source documentation", "status": "PARTIALLY COMPLETE", "evidence": "docs/dataset_sources.md & data/dataset_inventory.csv complete; 0 raw files downloaded under data/raw/."},
+    {"phase": 3, "name": "Dataset cleaning and validation", "status": "PARTIALLY COMPLETE", "evidence": "src/data_cleaning.py, 4 JSON audit reports, 4 unit tests pass; 0 raw rows processed."},
+    {"phase": 4, "name": "Indian 100-item abbreviation test set", "status": "COMPLETE", "evidence": "100 items in indian_abbreviation_test_100.csv (89 verified, 11 review_required); 13/13 validator checks pass (clinician validation pending)."},
+    {"phase": 5, "name": "Dataset splitting and contamination checks", "status": "PARTIALLY COMPLETE", "evidence": "create_dataset_splits.py, check_data_contamination.py, split_manifest.json, 3 unit tests pass; 0 MeDAL/Task 2 splits on disk."},
+    {"phase": 6, "name": "Baseline development and evaluation", "status": "PARTIALLY COMPLETE", "evidence": "Rule-based Baseline 3 evaluated (100.0% on Indian 100); Qwen2.5-1.5B & 7B base baselines NOT EVALUATED (CPU-only/no weights)."},
+    {"phase": 7, "name": "Model configuration and training preparation", "status": "COMPLETE", "evidence": "6 YAML configs, model_loader.py, check_hardware.py, hardware_report.json, training_setup.md, 7 unit tests pass."},
+    {"phase": 8, "name": "Task 1 QLoRA training", "status": "PARTIALLY COMPLETE", "evidence": "prepare_task1_training.py, train_task1.py, task1_qlora_training.ipynb & 3 unit tests pass; GPU training not executed (no MeDAL splits / CPU-only)."},
+    {"phase": 9, "name": "Task 1 evaluation", "status": "PARTIALLY COMPLETE", "evidence": "evaluate_task1.py, analyze_task1_errors.py, 4 unit tests pass; neural models & MeDAL internal_test Unavailable."},
+    {"phase": 10, "name": "Task 2 dataset preparation", "status": "PARTIALLY COMPLETE", "evidence": "prepare_task2_dataset.py, 15 synthetic pilot items, guidelines, 5 unit tests pass; 0 accepted records (NOT READY)."},
+    {"phase": 11, "name": "Task 2 human review and readiness verification", "status": "PARTIALLY COMPLETE", "evidence": "Clinical & Bengali review sheets + Phase 10D/10F audits complete; 0/15 human reviews completed."},
+    {"phase": 12, "name": "Task 2 QLoRA training", "status": "BLOCKED", "evidence": "Blocked at mandatory readiness check (Task 2 is NOT READY); models/task2_adapter/ is empty."},
+    {"phase": 13, "name": "Task 2 evaluation", "status": "BLOCKED", "evidence": "Blocked at mandatory prerequisite check (no Task 2 adapter or held-out test set)."},
+    {"phase": 14, "name": "Healthcare safety testing", "status": "PARTIALLY COMPLETE", "evidence": "30-case suite, src/safety.py, safety_tests.py, 4 unit tests pass (30/30 deterministic pass); neural models NOT EVALUATED."},
+    {"phase": 15, "name": "Offline application", "status": "COMPLETE", "evidence": "offline_inference.py, app.py (Streamlit), demo.py, offline_demo_guide.md, 3 unit tests pass (mocked routing + rule fallback)."},
+    {"phase": 16, "name": "GPU benchmarking and deployment verification", "status": "PARTIALLY COMPLETE", "evidence": "gpu_memory_benchmark.py, inference_speed_benchmark.py, final_benchmark.py, 2 unit tests pass; 8 GB CUDA VRAM is NOT TESTED."},
+    {"phase": 17, "name": "Final documentation and submission preparation", "status": "PARTIALLY COMPLETE", "evidence": "final_research_report.md, model_card.md, reproducibility_checklist.md, final_project_audit.md, submission/ created; PDF export & live Colab results pending."}
+  ],
+  "critical_blockers": [
+    "No raw datasets downloaded under data/raw/ (MeDAL required for Task 1 training).",
+    "Task 1 LoRA adapter (models/task1_adapter/) not trained in Google Colab yet.",
+    "Task 2 has 0/15 human clinical and Bengali reviews completed (NOT READY).",
+    "Task 2 LoRA adapter (models/task2_adapter/) and Task 2 held-out test set do not exist.",
+    "Local environment is CPU-only (cuda_available=false); 8 GB GPU VRAM & neural safety/accuracy are NOT TESTED."
+  ],
+  "recommended_next_action": "Download MeDAL into data/raw/meDAL/, run data_cleaning.py -> create_dataset_splits.py -> prepare_task1_training.py, and execute notebooks/task1_qlora_training.ipynb on a Google Colab CUDA GPU."
+}

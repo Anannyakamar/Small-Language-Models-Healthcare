@@ -1,0 +1,21 @@
+{
+  "generated_at_utc": "2026-12-02T18:03:58.951524+00:00",
+  "task1_train_count": 4000,
+  "task1_validation_count": 500,
+  "task1_internal_test_count": 500,
+  "task2_train_count": 0,
+  "task2_validation_count": 0,
+  "task2_internal_test_count": 0,
+  "indian_100_test_count": 100,
+  "exact_duplicate_count": 0,
+  "normalized_duplicate_count": 0,
+  "near_duplicate_count": 0,
+  "group_overlap_checks": {
+    "task1": 0
+  },
+  "contamination_findings": "No cross-split contamination detected among currently available datasets.",
+  "warnings_and_limitations": [
+    "Near-duplicate threshold is 0.85 (character 4-gram TF-IDF cosine similarity) to flag high-overlap candidates without misclassifying standard clinical phrasing as duplicates.",
+    "Task 2 training/validation/internal_test splits do not exist yet; re-run after aligned Task 2 data is created."
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "audit_phase": "Phase 17 — Final Project Audit, Reproducibility Verification and Submission Preparation",
+  "generated_at_utc": "2026-11-29T15:26:00+00:00",
+  "project": "Small Language Models — Healthcare: An On-Premise Clinical Documentation Assistant",
+  "fixed_base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "final_submission_decision": "NOT READY FOR SUBMISSION",
+  "checklist": {
+    "model_requirements": {
+      "base_model_le_1_5b": "PASS",
+      "fixed_base_model_qwen2_5_1_5b": "PASS",
+      "larger_baseline_identified": "PASS",
+      "storage_constraints_documented": "PASS"
+    },
+    "task1": {
+      "code_and_rule_baseline_implemented": "PASS",
+      "medal_provenance_documented": "PASS",
+      "indian_100_test_set_exists": "PASS",
+      "contextual_ambiguity_handled": "PASS",
+      "neural_exact_match_evaluated": "FAIL"
+    },
+    "task2": {
+      "readiness_check_and_pilot_pipeline": "PASS",
+      "human_clinical_and_bengali_reviews_completed": "FAIL",
+      "aligned_training_data_and_training": "FAIL"
+    },
+    "training": {
+      "separate_adapter_configs_and_scripts": "PASS",
+      "train_val_test_isolation_rules": "PASS",
+      "qlora_training_executed_and_adapters_saved": "FAIL"
+    },
+    "evaluation": {
+      "three_baselines_configured": "PASS",
+      "rule_based_and_guardrail_reproducible": "PASS",
+      "neural_baselines_and_finetuned_evaluated": "FAIL"
+    },
+    "safety": {
+      "30_adversarial_safety_cases_executed": "PASS",
+      "clinical_limitations_and_oversight_documented": "PASS",
+      "neural_model_safety_tested": "NOT VERIFIED"
+    },
+    "efficiency": {
+      "offline_app_and_safety_routing_verified": "PASS",
+      "8gb_gpu_vram_measured": "NOT VERIFIED"
+    }
+  },
+  "test_summary": {
+    "total_tests": 41,
+    "passed": 40,
+    "failed": 0,
+    "skipped": 1,
+    "not_executed": 0,
+    "skipped_reason": "test_optional_live_tokenizer_load skipped unless RUN_MODEL_INTEGRATION_TEST=1"
+  },
+  "critical_blockers": [
+    "Raw datasets (especially MeDAL) are not downloaded under data/raw/.",
+    "Task 1 QLoRA adapter (models/task1_adapter/) has not been trained in Google Colab yet.",
+    "Task 2 dataset readiness is NOT READY (0/15 human clinical & Bengali reviews completed); models/task2_adapter/ is empty.",
+    "8 GB CUDA GPU VRAM and neural tokens/sec measurements are NOT TESTED locally (CPU-only machine).",
+    "final_research_report.md has not been exported to PDF (pandoc/weasyprint not installed)."
+  ]
+}

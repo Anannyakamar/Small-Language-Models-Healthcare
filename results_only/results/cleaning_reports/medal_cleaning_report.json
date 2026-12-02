@@ -1,0 +1,30 @@
+{
+  "dataset_name": "MeDAL",
+  "status": "completed",
+  "generated_at_utc": "2026-12-02T18:03:53.391949+00:00",
+  "source_location": "/content/HealthcareSLM-main/data/raw/meDAL",
+  "original_record_count": 5000,
+  "valid_record_count": 5000,
+  "invalid_record_count": 0,
+  "missing_value_counts": {
+    "ABSTRACT_ID": 0,
+    "TEXT": 0,
+    "LOCATION": 0,
+    "LABEL": 0
+  },
+  "exact_duplicate_count": 0,
+  "whitespace_normalized_duplicate_count": 0,
+  "case_normalized_duplicate_count": 0,
+  "near_duplicate_pairs_count": 0,
+  "records_flagged_for_review": 0,
+  "cleaning_operations_performed": [
+    "Loaded 1 CSV file(s) with mapped schema: {'sentence': 'TEXT', 'abbreviation_or_location': 'LOCATION', 'label': 'LABEL'}",
+    "Stripped leading/trailing whitespace on string columns",
+    "Flagged empty records, missing required fields, and exact duplicates to review file"
+  ],
+  "output_files": [
+    "/content/HealthcareSLM-main/data/processed/task1/medal_cleaned.csv",
+    "/content/HealthcareSLM-main/data/processed/task1/medal_review_required.csv"
+  ],
+  "warnings_and_limitations": []
+}

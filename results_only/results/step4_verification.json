@@ -1,0 +1,24 @@
+{
+  "step": "Step 4 — Implementation Verification and Quality Check",
+  "generated_at_utc": "2026-11-29T18:00:00+00:00",
+  "step3_target_task": "P0.1 (Phase 2) — Download MeDAL dataset into data/raw/meDAL/",
+  "verification_classification": "BLOCKED",
+  "project_integrity": {
+    "indian_test_100_sha256_match": true,
+    "medal_raw_files_count": 0,
+    "task1_adapter_files_count": 0,
+    "task2_adapter_files_count": 0,
+    "no_fabricated_results": true,
+    "no_unrelated_files_overwritten": true
+  },
+  "test_execution_results": {
+    "command": "python -m unittest discover -s tests -v",
+    "total_tests": 41,
+    "passed": 40,
+    "failed": 0,
+    "skipped": 1,
+    "skipped_reason": "test_optional_live_tokenizer_load skipped unless RUN_MODEL_INTEGRATION_TEST=1"
+  },
+  "blocker_details": "External network access is disabled in the sandboxed terminal (socket.gaierror: [Errno 11001] getaddrinfo failed), so MeDAL could not be downloaded into data/raw/meDAL/.",
+  "recommended_correction": "Manually download MeDAL (from https://zenodo.org/record/4482922 or https://huggingface.co/datasets/McGill-NLP/medal) on a network-enabled machine or Google Colab into data/raw/meDAL/, then run P0.2 (data_cleaning.py -> create_dataset_splits.py -> check_data_contamination.py -> prepare_task1_training.py)."
+}

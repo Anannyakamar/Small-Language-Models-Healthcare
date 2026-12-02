@@ -1,0 +1,114 @@
+{
+  "generated_at_utc": "2026-11-29T14:16:02.395342+00:00",
+  "hardware": {
+    "os": "Windows-10-10.0.26300-SP0",
+    "python_version": "3.11.9",
+    "cpu_cores": 16,
+    "torch_version": "2.7.1+cpu",
+    "cuda_available": false,
+    "gpu_name": "none"
+  },
+  "random_seed": 42,
+  "task1_results": [
+    {
+      "task": "task1_abbreviation_resolution",
+      "dataset": "indian_abbreviation_test_100",
+      "model_name": "rule_based_dictionary_v1",
+      "baseline_type": "baseline3_no_model",
+      "total_examples": 100,
+      "correct_examples": 100,
+      "incorrect_examples": 0,
+      "uncertain_examples": 0,
+      "exact_match_accuracy": 1.0,
+      "hallucination_rate": "",
+      "omission_rate": "",
+      "readability_score": "",
+      "inference_time_seconds": 0.0064,
+      "tokens_per_second": "",
+      "hardware": "Windows-10-10.0.26300-SP0 | CPUx16 | CUDA=False",
+      "notes": "Verified subset=1.0; Review-required subset=1.0"
+    },
+    {
+      "task": "task1_abbreviation_resolution",
+      "dataset": "indian_abbreviation_test_100",
+      "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+      "baseline_type": "baseline1_small_model",
+      "total_examples": 100,
+      "correct_examples": "",
+      "incorrect_examples": "",
+      "uncertain_examples": "",
+      "exact_match_accuracy": "",
+      "hallucination_rate": "",
+      "omission_rate": "",
+      "readability_score": "",
+      "inference_time_seconds": "",
+      "tokens_per_second": "",
+      "hardware": "Windows-10-10.0.26300-SP0 | CPUx16 | CUDA=False",
+      "notes": "Not measured locally (pass --run-models with downloaded weights / GPU environment)."
+    },
+    {
+      "task": "task1_abbreviation_resolution",
+      "dataset": "indian_abbreviation_test_100",
+      "model_name": "Qwen/Qwen2.5-7B-Instruct",
+      "baseline_type": "baseline2_larger_model",
+      "total_examples": 100,
+      "correct_examples": "",
+      "incorrect_examples": "",
+      "uncertain_examples": "",
+      "exact_match_accuracy": "",
+      "hallucination_rate": "",
+      "omission_rate": "",
+      "readability_score": "",
+      "inference_time_seconds": "",
+      "tokens_per_second": "",
+      "hardware": "Windows-10-10.0.26300-SP0 | CPUx16 | CUDA=False",
+      "notes": "Not measured locally (pass --run-models with downloaded weights / GPU environment)."
+    },
+    {
+      "task": "task1_abbreviation_resolution",
+      "dataset": "medal_internal_test",
+      "model_name": "rule_based_dictionary_v1",
+      "baseline_type": "baseline3_no_model",
+      "total_examples": 0,
+      "correct_examples": "",
+      "incorrect_examples": "",
+      "uncertain_examples": "",
+      "exact_match_accuracy": "",
+      "hallucination_rate": "",
+      "omission_rate": "",
+      "readability_score": "",
+      "inference_time_seconds": "",
+      "tokens_per_second": "",
+      "hardware": "Windows-10-10.0.26300-SP0 | CPUx16 | CUDA=False",
+      "notes": "Dataset not found (data/splits/task1/internal_test.csv); not measured."
+    }
+  ],
+  "task1_details": {
+    "baseline3_indian_abbreviation_test_100": {
+      "metrics": {
+        "total_examples": 100,
+        "correct_examples": 100,
+        "incorrect_examples": 0,
+        "uncertain_examples": 0,
+        "exact_match_accuracy": 1.0
+      },
+      "verification_breakdown": {
+        "Verified": {
+          "total_examples": 89,
+          "correct_examples": 89,
+          "incorrect_examples": 0,
+          "uncertain_examples": 0,
+          "exact_match_accuracy": 1.0
+        },
+        "Review required": {
+          "total_examples": 11,
+          "correct_examples": 11,
+          "incorrect_examples": 0,
+          "uncertain_examples": 0,
+          "exact_match_accuracy": 1.0
+        }
+      }
+    }
+  },
+  "task2_status": "not_measured_no_reviewed_aligned_dataset"
+}

@@ -1,0 +1,57 @@
+{
+  "dataset_path": "data/annotations/indian_abbreviations/indian_abbreviation_test_100.csv",
+  "generated_at_utc": "2026-11-29T15:25:57.016656+00:00",
+  "clinician_validation_notice": "This test set has not yet undergone independent clinician validation.",
+  "total_examples": 100,
+  "unique_abbreviations": 92,
+  "category_distribution": {
+    "Common Clinical Abbreviations": 26,
+    "Prescription & Frequency": 22,
+    "Clinical History & Documentation": 18,
+    "Examination & Investigation": 18,
+    "Indian Clinical Usage": 16
+  },
+  "difficulty_distribution": {
+    "Easy": 59,
+    "Medium": 31,
+    "Hard": 10
+  },
+  "verified_examples_count": 89,
+  "review_required_examples_count": 11,
+  "duplicate_sentences_count": 0,
+  "normalized_duplicate_sentences_count": 0,
+  "duplicate_abbreviation_context_pairs_count": 0,
+  "contamination_check_results": {
+    "method": "Exact string match and whitespace/case-normalized sentence match against available training CSVs",
+    "training_files_checked": [],
+    "exact_overlap_count": 0,
+    "normalized_overlap_count": 0,
+    "overlapping_ids": [],
+    "limitations": [
+      "No local training CSV files were found in data/processed/task1/, data/raw/meDAL/, or data/splits/; re-run contamination check after training datasets are downloaded and split."
+    ]
+  },
+  "source_verification_status": {
+    "all_verified_rows_have_source_and_url": true,
+    "missing_source_for_verified_count": 0
+  },
+  "validation_results": {
+    "passed": true,
+    "checks": {
+      "exactly_100_examples": true,
+      "unique_ids": true,
+      "ids_001_to_100": true,
+      "no_empty_sentences": true,
+      "no_empty_abbreviations": true,
+      "no_empty_expansions": true,
+      "abbreviation_in_sentence": true,
+      "required_columns_present": true,
+      "no_duplicate_sentences": true,
+      "no_duplicate_abbreviation_context_pairs": true,
+      "no_training_contamination": true,
+      "review_required_isolated": true,
+      "verified_sources_present": true
+    },
+    "failures": []
+  }
+}

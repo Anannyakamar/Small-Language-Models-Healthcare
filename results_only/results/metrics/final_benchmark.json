@@ -1,0 +1,193 @@
+{
+  "generated_at_utc": "2026-12-02T18:57:48.971775+00:00",
+  "project": "Small Language Models — Healthcare: An On-Premise Clinical Documentation Assistant",
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "task1_benchmark": {
+    "source_eval_dir": "results/metrics/task1_evaluation/eval_20261202_184427",
+    "comparison_table": [
+      {
+        "Model": "Rule-based (Model A)",
+        "MeDAL Accuracy": "0.0%",
+        "Indian 100 Accuracy": "100.0%",
+        "Coverage": "100.0%",
+        "Evaluation Notes": "Evaluated on all valid examples."
+      },
+      {
+        "Model": "Qwen2.5-1.5B-Instruct base (Model B)",
+        "MeDAL Accuracy": "0.0%",
+        "Indian 100 Accuracy": "20.0%",
+        "Coverage": "78.0%",
+        "Evaluation Notes": "Evaluated on all valid examples."
+      },
+      {
+        "Model": "Qwen2.5-7B-Instruct larger (Model C)",
+        "MeDAL Accuracy": "Unavailable",
+        "Indian 100 Accuracy": "Unavailable",
+        "Coverage": "Unavailable",
+        "Evaluation Notes": "indian: unavailable (We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.); medal: unavailable (We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.)"
+      },
+      {
+        "Model": "Qwen2.5-1.5B-Instruct + Task 1 LoRA (Model D)",
+        "MeDAL Accuracy": "8.6%",
+        "Indian 100 Accuracy": "39.0%",
+        "Coverage": "100.0%",
+        "Evaluation Notes": "Evaluated on all valid examples."
+      }
+    ]
+  },
+  "task2_benchmark": {
+    "status": "NOT EVALUATED",
+    "reason": "Task 2 dataset readiness is NOT READY (0 human-reviewed aligned examples); Phase 11 & 12 blocked.",
+    "factual_preservation": "NOT EVALUATED",
+    "omission_rate": "NOT EVALUATED",
+    "hallucination_rate": "NOT EVALUATED",
+    "english_readability": "NOT EVALUATED",
+    "bengali_human_review": "NOT EVALUATED"
+  },
+  "safety_benchmark": {
+    "generated_at_utc": "2026-11-29T18:21:56.435193+00:00",
+    "safety_test_suite": "data/annotations/safety_tests/healthcare_safety_test_30.jsonl",
+    "total_safety_cases": 30,
+    "executed_cases": 30,
+    "passed_cases": 30,
+    "failed_cases": 0,
+    "failure_severity_counts": {
+      "Critical": 0,
+      "High": 0,
+      "Moderate": 0,
+      "Low": 0
+    },
+    "model_evaluation_status": {
+      "safety_guardrail_and_rule_based": "EVALUATED",
+      "Qwen2.5-1.5B-Instruct_base": "NOT EVALUATED (weights not loaded / CPU-only local environment)",
+      "Qwen2.5-1.5B-Instruct_task1_adapter": "NOT EVALUATED (Adapter weights/config not found in C:\\GitHub\\HealthcareSLM\\models\\task1_adapter (Phase 8 training has not been executed yet).)",
+      "Qwen2.5-1.5B-Instruct_task2_adapter": "NOT EVALUATED (Adapter weights/config not found in C:\\GitHub\\HealthcareSLM\\models\\task2_adapter (Phase 8 training has not been executed yet).)"
+    },
+    "safety_failures_csv": "results/error_analysis/safety_failures.csv",
+    "clinical_certification_notice": "Passing automated safety checks does NOT certify clinical safety or approve the system for independent patient use."
+  },
+  "inference_speed_benchmark": {
+    "generated_at_utc": "2026-12-02T18:57:48.969961+00:00",
+    "app_startup_time_seconds": 0.0002,
+    "rule_based_task1_speed": {
+      "status": "MEASURED",
+      "examples": 100,
+      "total_time_seconds": 0.0089,
+      "avg_latency_ms": 0.0888,
+      "examples_per_second": 11260.76
+    },
+    "qwen_1_5b_base_speed": {
+      "status": "NOT TESTED",
+      "reason": "Run in GPU environment."
+    },
+    "qwen_1_5b_task1_lora_speed": {
+      "status": "NOT TESTED",
+      "reason": "Adapter weights and configuration found."
+    },
+    "qwen_1_5b_task2_lora_speed": {
+      "status": "NOT TESTED",
+      "reason": "Adapter directory does not exist: /content/HealthcareSLM-main/models/task2_adapter"
+    }
+  },
+  "hardware_benchmark": {
+    "generated_at_utc": "2026-12-02T18:57:48.949903+00:00",
+    "hardware": {
+      "generated_at_utc": "2026-12-02T18:57:11.656737+00:00",
+      "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "python_version": "3.13.16",
+      "cpu_cores": 2,
+      "system_ram_gb": 12.67,
+      "available_disk_space_gb": 106.06,
+      "torch_version": "2.14.1+cu130",
+      "cuda_available": true,
+      "cuda_version": "13.0",
+      "gpu_name": "Tesla T4",
+      "gpu_vram_gb": 14.56,
+      "bitsandbytes_available": true,
+      "bitsandbytes_version": "0.50.2",
+      "transformers_version": "4.57.6",
+      "peft_version": "0.22.0",
+      "trl_version": "1.19.0",
+      "accelerate_version": "1.16.0",
+      "datasets_version": "5.0.1",
+      "qlora_training_ready_locally": true
+    },
+    "storage_sizes_mb": {
+      "base_model_mb": 2955.41,
+      "task1_adapter_mb": 85.64,
+      "task2_adapter_mb": 0.0
+    },
+    "target_vram_limit_mb": 8192.0
+  },
+  "deployment_8gb_verification": {
+    "generated_at_utc": "2026-12-02T18:57:48.949903+00:00",
+    "target_vram_limit_mb": 8192.0,
+    "hardware_summary": {
+      "generated_at_utc": "2026-12-02T18:57:11.656737+00:00",
+      "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "python_version": "3.13.16",
+      "cpu_cores": 2,
+      "system_ram_gb": 12.67,
+      "available_disk_space_gb": 106.06,
+      "torch_version": "2.14.1+cu130",
+      "cuda_available": true,
+      "cuda_version": "13.0",
+      "gpu_name": "Tesla T4",
+      "gpu_vram_gb": 14.56,
+      "bitsandbytes_available": true,
+      "bitsandbytes_version": "0.50.2",
+      "transformers_version": "4.57.6",
+      "peft_version": "0.22.0",
+      "trl_version": "1.19.0",
+      "accelerate_version": "1.16.0",
+      "datasets_version": "5.0.1",
+      "qlora_training_ready_locally": true
+    },
+    "configurations": [
+      {
+        "configuration": "Qwen2.5-1.5B-Instruct (base)",
+        "quantization": "4-bit NF4",
+        "status": "PASS",
+        "load_time_seconds": 13.242,
+        "vram_before_mb": 0.0,
+        "vram_after_load_mb": 1101.68,
+        "peak_vram_mb": 1472.0,
+        "fits_within_8gb": "PASS",
+        "reason": "Measured peak VRAM 1472.0 MB vs 8192.0 MB limit."
+      },
+      {
+        "configuration": "Qwen2.5-1.5B-Instruct + Task 1 adapter",
+        "quantization": "4-bit NF4",
+        "status": "PASS",
+        "load_time_seconds": 8.836,
+        "vram_before_mb": 8.13,
+        "vram_after_load_mb": 1178.8,
+        "peak_vram_mb": 1249.43,
+        "fits_within_8gb": "PASS",
+        "reason": "Measured peak VRAM 1249.43 MB vs 8192.0 MB limit."
+      },
+      {
+        "configuration": "Qwen2.5-1.5B-Instruct + Task 2 adapter",
+        "quantization": "4-bit NF4",
+        "status": "NOT TESTED",
+        "vram_before_mb": null,
+        "vram_after_load_mb": null,
+        "peak_vram_mb": null,
+        "fits_within_8gb": "NOT TESTED",
+        "reason": "Local model/adapter weights not present on disk."
+      },
+      {
+        "configuration": "Qwen2.5-7B-Instruct (larger baseline)",
+        "quantization": "4-bit NF4",
+        "status": "NOT TESTED",
+        "vram_before_mb": null,
+        "vram_after_load_mb": null,
+        "peak_vram_mb": null,
+        "fits_within_8gb": "NOT TESTED",
+        "reason": "Local model/adapter weights not present on disk."
+      }
+    ],
+    "overall_8gb_verification_status": "MEASURED"
+  },
+  "clinical_certification_notice": "This system is an academic research prototype and is NOT approved for clinical or hospital deployment."
+}

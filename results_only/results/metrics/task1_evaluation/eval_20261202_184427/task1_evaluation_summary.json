@@ -1,0 +1,83 @@
+{
+  "generated_at_utc": "2026-12-02T18:57:04.707544+00:00",
+  "evaluation_dir": "results/metrics/task1_evaluation/eval_20261202_184427",
+  "hardware": {
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python_version": "3.13.16",
+    "cpu_cores": 2,
+    "torch_version": "2.14.1+cu130",
+    "cuda_available": true,
+    "gpu_name": "Tesla T4"
+  },
+  "adapter_ready": true,
+  "adapter_status_message": "Adapter weights and configuration found.",
+  "dataset_validations": {
+    "medal": {
+      "dataset": "medal",
+      "total_examples": 500,
+      "valid": true,
+      "duplicate_ids": 0,
+      "missing_labels": 0,
+      "issues": [],
+      "columns": {
+        "id": "record_id",
+        "sentence": "TEXT",
+        "abbreviation": "LOCATION",
+        "label": "LABEL"
+      }
+    },
+    "indian": {
+      "dataset": "indian",
+      "total_examples": 100,
+      "valid": true,
+      "duplicate_ids": 0,
+      "missing_labels": 0,
+      "issues": [],
+      "columns": {
+        "id": "id",
+        "sentence": "sentence",
+        "abbreviation": "abbreviation",
+        "label": "correct_expansion"
+      }
+    }
+  },
+  "comparison_table": [
+    {
+      "Model": "Rule-based (Model A)",
+      "MeDAL Accuracy": "0.0%",
+      "Indian 100 Accuracy": "100.0%",
+      "Coverage": "100.0%",
+      "Evaluation Notes": "Evaluated on all valid examples."
+    },
+    {
+      "Model": "Qwen2.5-1.5B-Instruct base (Model B)",
+      "MeDAL Accuracy": "0.0%",
+      "Indian 100 Accuracy": "20.0%",
+      "Coverage": "78.0%",
+      "Evaluation Notes": "Evaluated on all valid examples."
+    },
+    {
+      "Model": "Qwen2.5-7B-Instruct larger (Model C)",
+      "MeDAL Accuracy": "Unavailable",
+      "Indian 100 Accuracy": "Unavailable",
+      "Coverage": "Unavailable",
+      "Evaluation Notes": "indian: unavailable (We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.); medal: unavailable (We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.)"
+    },
+    {
+      "Model": "Qwen2.5-1.5B-Instruct + Task 1 LoRA (Model D)",
+      "MeDAL Accuracy": "8.6%",
+      "Indian 100 Accuracy": "39.0%",
+      "Coverage": "100.0%",
+      "Evaluation Notes": "Evaluated on all valid examples."
+    }
+  ],
+  "saved_prediction_files": [
+    "results/metrics/task1_evaluation/eval_20261202_184427/medal_predictions_rule_based.csv",
+    "results/metrics/task1_evaluation/eval_20261202_184427/indian_predictions_rule_based.csv",
+    "results/metrics/task1_evaluation/eval_20261202_184427/medal_predictions_base_1_5b.csv",
+    "results/metrics/task1_evaluation/eval_20261202_184427/indian_predictions_base_1_5b.csv",
+    "results/metrics/task1_evaluation/eval_20261202_184427/medal_predictions_finetuned.csv",
+    "results/metrics/task1_evaluation/eval_20261202_184427/indian_predictions_finetuned.csv"
+  ],
+  "clinician_validation_notice": "The 100-item Indian test set has not yet undergone independent clinician validation."
+}

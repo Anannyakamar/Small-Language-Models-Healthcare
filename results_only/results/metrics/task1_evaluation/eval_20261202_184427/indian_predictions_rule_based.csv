@@ -1,0 +1,101 @@
+id,sentence,abbreviation,expected_expansion,raw_prediction,normalized_prediction,exact_match,abstention_status,error_category,verification_status,category,context_type
+001,Take Tab Metformin 500 mg OD after breakfast.,OD,once daily,once daily,once daily,True,answered,,Verified,Prescription & Frequency,Prescription
+002,Instill two drops of Moxifloxacin eye drops in OD every six hours.,OD,oculus dexter (right eye),oculus dexter (right eye),oculus dexter (right eye,True,answered,,Review required,Prescription & Frequency,Prescription
+003,Patient advised Tab Amoxicillin 500 mg BD for five days.,BD,twice daily,twice daily,twice daily,True,answered,,Verified,Prescription & Frequency,Prescription
+004,Gargle with warm saline TDS after meals for throat soreness.,TDS,three times daily,three times daily,three times daily,True,answered,,Verified,Prescription & Frequency,Prescription
+005,Apply topical antibiotic ointment QID over the healing wound.,QID,four times daily,four times daily,four times daily,True,answered,,Verified,Prescription & Frequency,Prescription
+006,Take Tab Atorvastatin 10 mg HS with water.,HS,at bedtime,at bedtime,at bedtime,True,answered,,Verified,Prescription & Frequency,Prescription
+007,Use Tab Paracetamol 500 mg SOS if fever exceeds 100 F.,SOS,if needed,if needed,if needed,True,answered,,Verified,Prescription & Frequency,Prescription
+008,Nebulization with Salbutamol ordered PRN for wheezing episodes.,PRN,as needed,as needed,as needed,True,answered,,Verified,Prescription & Frequency,Prescription
+009,Take Tab Pantoprazole 40 mg AC thirty minutes before morning tea.,AC,before meals,before meals,before meals,True,answered,,Verified,Prescription & Frequency,Prescription
+010,Administer Tab Ibuprofen 400 mg PC to reduce gastric irritation.,PC,after meals,after meals,after meals,True,answered,,Verified,Prescription & Frequency,Prescription
+011,Give Inj Hydrocortisone 100 mg IV STAT in the emergency room.,STAT,immediately,immediately,immediately,True,answered,,Verified,Prescription & Frequency,Prescription
+012,Switch antibiotic therapy from intravenous to PO once oral intake improves.,PO,by mouth,by mouth,by mouth,True,answered,,Verified,Prescription & Frequency,Prescription
+013,Start IV fluids with Normal Saline at maintenance rate.,IV,intravenous,intravenous,intravenous,True,answered,,Verified,Prescription & Frequency,Prescription
+014,Administer Tetanus Toxoid 0.5 mL IM into the deltoid muscle.,IM,intramuscular,intramuscular,intramuscular,True,answered,,Verified,Prescription & Frequency,Prescription
+015,Inject regular insulin SC into the anterior abdominal wall.,SC,subcutaneous,subcutaneous,subcutaneous,True,answered,,Verified,Prescription & Frequency,Prescription
+016,Keep Tab Nitroglycerin 0.5 mg SL during acute chest discomfort.,SL,sublingual,sublingual,sublingual,True,answered,,Verified,Prescription & Frequency,Prescription
+017,Dispense TAB Azithromycin 500 mg for a three-day course.,TAB,tablet,tablet,tablet,True,answered,,Verified,Prescription & Frequency,Prescription
+018,Prescribed CAP Omeprazole 20 mg every morning on an empty stomach.,CAP,capsule,capsule,capsule,True,answered,,Verified,Prescription & Frequency,Prescription
+019,Give SYP Ambroxol 5 mL three times a day for productive cough.,SYP,syrup,syrup,syrup,True,answered,,Verified,Prescription & Frequency,Prescription
+020,Administer INJ Ceftriaxone 1 g slowly over fifteen minutes.,INJ,injection,injection,injection,True,answered,,Verified,Prescription & Frequency,Prescription
+021,Administer 10 U of basal insulin before dinner as charted.,U,units,units,units,True,answered,,Review required,Prescription & Frequency,Prescription
+022,Vitamin D3 60000 IU weekly sachet prescribed for eight weeks.,IU,international units,international units,international units,True,answered,,Review required,Prescription & Frequency,Prescription
+023,45-year-old male with H/O bronchial asthma since childhood.,H/O,history of,history of,history of,True,answered,,Verified,Clinical History & Documentation,History
+024,Patient presented to casualty C/O severe epigastric pain and vomiting.,C/O,complaining of,complaining of,complaining of,True,answered,,Verified,Clinical History & Documentation,History
+025,Advised R/V in medicine clinic after seven days with lab reports.,R/V,review,review,review,True,answered,,Verified,Clinical History & Documentation,Follow-up
+026,Scheduled for F/U in cardiology OPD two weeks post discharge.,F/U,follow-up,follow-up,follow-up,True,answered,,Verified,Clinical History & Documentation,Follow-up
+027,"60-year-old female, K/C/O hypothyroidism on regular thyroxine.",K/C/O,known case of,known case of,known case of,True,answered,,Verified,Clinical History & Documentation,History
+028,P/H of pulmonary tuberculosis treated completely ten years ago.,P/H,past history,past history,past history,True,answered,,Verified,Clinical History & Documentation,History
+029,Drug allergy status documented as N/K/A on admission sheet.,N/K/A,no known allergies,no known allergies,no known allergies,True,answered,,Verified,Clinical History & Documentation,History
+030,Keep patient NPO from midnight prior to elective laparoscopic surgery.,NPO,nothing by mouth,nothing by mouth,nothing by mouth,True,answered,,Verified,Clinical History & Documentation,Discharge / Pre-op
+031,"O/E patient is conscious, oriented, and afebrile.",O/E,on examination,on examination,on examination,True,answered,,Verified,Clinical History & Documentation,Examination
+032,Chest radiograph shows findings S/O lower lobe pneumonia.,S/O,suggestive of,suggestive of,suggestive of,True,answered,,Review required,Clinical History & Documentation,Investigation
+033,Working D/D includes acute viral hepatitis and leptospirosis.,D/D,differential diagnosis,differential diagnosis,differential diagnosis,True,answered,,Verified,Clinical History & Documentation,History
+034,Repeat troponin ordered to R/O acute coronary syndrome.,R/O,rule out,rule out,rule out,True,answered,,Review required,Clinical History & Documentation,Investigation
+035,F/H significant for premature ischemic heart disease in father.,F/H,family history,family history,family history,True,answered,,Verified,Clinical History & Documentation,History
+036,D/C summary handed over to attendant with medication list.,D/C,discharge,discharge,discharge,True,answered,,Verified,Clinical History & Documentation,Discharge
+037,Medication D/C ordered for aspirin prior to dental extraction.,D/C,discontinue,discontinue,discontinue,True,answered,,Review required,Clinical History & Documentation,Prescription
+038,T/T advised includes oral hydration and rest at home.,T/T,treatment,treatment,treatment,True,answered,,Verified,Clinical History & Documentation,Discharge
+039,Routine blood counts and renal parameters are WNL.,WNL,within normal limits,within normal limits,within normal limits,True,answered,,Verified,Clinical History & Documentation,Investigation
+040,Clinical note records NAD on systemic respiratory auscultation.,NAD,no abnormality detected,no abnormality detected,no abnormality detected,True,answered,,Verified,Clinical History & Documentation,Examination
+041,Long-standing DM complicated by peripheral neuropathy in both feet.,DM,diabetes mellitus,diabetes mellitus,diabetes mellitus,True,answered,,Verified,Common Clinical Abbreviations,History
+042,Patient newly diagnosed with DM2 and started on lifestyle modification.,DM2,type 2 diabetes mellitus,type 2 diabetes mellitus,type 2 diabetes mellitus,True,answered,,Verified,Common Clinical Abbreviations,History
+043,Regular antihypertensive therapy maintained for essential HTN.,HTN,hypertension,hypertension,hypertension,True,answered,,Verified,Common Clinical Abbreviations,History
+044,Known case of CAD with prior coronary angioplasty in 2021.,CAD,coronary artery disease,coronary artery disease,coronary artery disease,True,answered,,Verified,Common Clinical Abbreviations,History
+045,Stage 3 CKD managed with salt restriction and nephrologist follow-up.,CKD,chronic kidney disease,chronic kidney disease,chronic kidney disease,True,answered,,Verified,Common Clinical Abbreviations,History
+046,Exacerbation of COPD triggered by winter air pollution.,COPD,chronic obstructive pulmonary disease,chronic obstructive pulmonary disease,chronic obstructive pulmonary disease,True,answered,,Verified,Common Clinical Abbreviations,History
+047,Elderly patient reports progressive SOB on climbing one flight of stairs.,SOB,shortness of breath,shortness of breath,shortness of breath,True,answered,,Verified,Common Clinical Abbreviations,Symptoms
+048,Recorded supine BP is 128/82 mmHg in the right arm.,BP,blood pressure,blood pressure,blood pressure,True,answered,,Verified,Common Clinical Abbreviations,Examination
+049,Resting HR is 76 beats per minute and regular.,HR,heart rate,heart rate,heart rate,True,answered,,Verified,Common Clinical Abbreviations,Examination
+050,Monitor vitals every 4 HR during the first postoperative day.,HR,hour,hour,hour,True,answered,,Verified,Common Clinical Abbreviations,Monitoring
+051,Baseline RR measured at 18 breaths per minute at rest.,RR,respiratory rate,respiratory rate,respiratory rate,True,answered,,Verified,Common Clinical Abbreviations,Examination
+052,Pulse oximetry shows SpO2 of 98% on room air.,SpO2,peripheral oxygen saturation,peripheral oxygen saturation,peripheral oxygen saturation,True,answered,,Verified,Common Clinical Abbreviations,Examination
+053,Check Hb before scheduling elective surgery to rule out anemia.,Hb,hemoglobin,hemoglobin,hemoglobin,True,answered,,Verified,Common Clinical Abbreviations,Investigation
+054,Twelve-lead ECG showed normal sinus rhythm without ischemic changes.,ECG,electrocardiogram,electrocardiogram,electrocardiogram,True,answered,,Verified,Common Clinical Abbreviations,Investigation
+055,Erect CXR PA view revealed clear lung fields and normal cardiothoracic ratio.,CXR,chest X-ray,chest X-ray,chest x-ray,True,answered,,Verified,Common Clinical Abbreviations,Investigation
+056,Ordered CBC with peripheral smear for persistent fever workup.,CBC,complete blood count,complete blood count,complete blood count,True,answered,,Verified,Common Clinical Abbreviations,Investigation
+057,Baseline LFT checked prior to initiating hepatotoxic medication.,LFT,liver function test,liver function test,liver function test,True,answered,,Verified,Common Clinical Abbreviations,Investigation
+058,Monitor serum creatinine and KFT before contrast imaging.,KFT,kidney function test,kidney function test,kidney function test,True,answered,,Verified,Common Clinical Abbreviations,Investigation
+059,RFT remained stable after diuretic dose adjustment.,RFT,renal function test,renal function test,renal function test,True,answered,,Verified,Common Clinical Abbreviations,Investigation
+060,Annual TFT advised to titrate levothyroxine replacement.,TFT,thyroid function test,thyroid function test,thyroid function test,True,answered,,Verified,Common Clinical Abbreviations,Investigation
+061,Glucometer RBS checked in casualty was 142 mg/dL.,RBS,random blood sugar,random blood sugar,random blood sugar,True,answered,,Verified,Common Clinical Abbreviations,Investigation
+062,Patient instructed to give venous FBS after an eight-hour overnight fast.,FBS,fasting blood sugar,fasting blood sugar,fasting blood sugar,True,answered,,Verified,Common Clinical Abbreviations,Investigation
+063,Draw PPBS exactly two hours after starting breakfast.,PPBS,postprandial blood sugar,postprandial blood sugar,postprandial blood sugar,True,answered,,Verified,Common Clinical Abbreviations,Investigation
+064,Three-month glycemic control assessed via HbA1c assay.,HbA1c,glycated hemoglobin,glycated hemoglobin,glycated hemoglobin,True,answered,,Verified,Common Clinical Abbreviations,Investigation
+065,Elevated ESR and CRP noted in inflammatory arthritis workup.,ESR,erythrocyte sedimentation rate,erythrocyte sedimentation rate,erythrocyte sedimentation rate,True,answered,,Verified,Common Clinical Abbreviations,Investigation
+066,Arterial line placed for serial ABG analysis in respiratory failure.,ABG,arterial blood gas,arterial blood gas,arterial blood gas,True,answered,,Verified,Common Clinical Abbreviations,Investigation
+067,"Measured PR is 84 beats per minute, good volume, no radio-femoral delay.",PR,pulse rate,pulse rate,pulse rate,True,answered,,Verified,Examination & Investigation,Examination
+068,Surgical resident performed PR examination to check for melena.,PR,per rectum,per rectum,per rectum,True,answered,,Review required,Examination & Investigation,Examination
+069,Urgent CT pulmonary angiogram ordered to exclude PE in acute hypoxia.,PE,pulmonary embolism,pulmonary embolism,pulmonary embolism,True,answered,,Verified,Examination & Investigation,Investigation
+070,Routine PE at discharge showed clear chest and healed incision.,PE,physical examination,physical examination,physical examination,True,answered,,Verified,Examination & Investigation,Examination
+071,Non-contrast CT brain ruled out acute intracranial hemorrhage.,CT,computed tomography,computed tomography,computed tomography,True,answered,,Verified,Examination & Investigation,Investigation
+072,Pre-operative bleeding profile includes BT and CT values.,CT,clotting time,clotting time,clotting time,True,answered,,Review required,Examination & Investigation,Investigation
+073,Check PT and INR weekly for patients on oral warfarin.,PT,prothrombin time,prothrombin time,prothrombin time,True,answered,,Verified,Examination & Investigation,Investigation
+074,Referred to PT department for post-stroke gait rehabilitation.,PT,physiotherapy,physiotherapy,physiotherapy,True,answered,,Verified,Examination & Investigation,Follow-up
+075,Patient maintaining oxygen saturation above 96% on RA.,RA,room air,room air,room air,True,answered,,Verified,Examination & Investigation,Examination
+076,Rheumatology clinic managing seropositive RA with methotrexate.,RA,rheumatoid arthritis,rheumatoid arthritis,rheumatoid arthritis,True,answered,,Verified,Examination & Investigation,History
+077,Echocardiography showed severe MS with dilated left atrium.,MS,mitral stenosis,mitral stenosis,mitral stenosis,True,answered,,Review required,Examination & Investigation,Investigation
+078,"P/A examination revealed soft, non-tender abdomen with normal bowel sounds.",P/A,per abdomen,per abdomen,per abdomen,True,answered,,Verified,Examination & Investigation,Examination
+079,CVS examination showed normal S1 and S2 heart sounds with no murmur.,CVS,cardiovascular system,cardiovascular system,cardiovascular system,True,answered,,Verified,Examination & Investigation,Examination
+080,CNS examination intact with normal cranial nerves and plantar reflexes.,CNS,central nervous system,central nervous system,central nervous system,True,answered,,Verified,Examination & Investigation,Examination
+081,RS auscultation demonstrated equal bilateral air entry.,RS,respiratory system,respiratory system,respiratory system,True,answered,,Verified,Examination & Investigation,Examination
+082,B/L pedal edema noted on lower limb inspection.,B/L,bilateral,bilateral,bilateral,True,answered,,Review required,Examination & Investigation,Examination
+083,USG abdomen ordered to evaluate right upper quadrant pain.,USG,ultrasonography,ultrasonography,ultrasonography,True,answered,,Verified,Examination & Investigation,Investigation
+084,Sputum tested negative for AFB on two consecutive morning samples.,AFB,acid-fast bacilli,acid-fast bacilli,acid-fast bacilli,True,answered,,Verified,Examination & Investigation,Investigation
+085,Patient registered at general medicine OPD for blood pressure check.,OPD,outpatient department,outpatient department,outpatient department,True,answered,,Verified,Indian Clinical Usage,Outpatient
+086,Transferred from emergency to medicine IPD ward for observation.,IPD,inpatient department,inpatient department,inpatient department,True,answered,,Verified,Indian Clinical Usage,Inpatient
+087,Admitted to medical ICU for continuous hemodynamic monitoring.,ICU,intensive care unit,intensive care unit,intensive care unit,True,answered,,Verified,Indian Clinical Usage,Inpatient
+088,Preterm neonate shifted to NICU for thermal regulation.,NICU,neonatal intensive care unit,neonatal intensive care unit,neonatal intensive care unit,True,answered,,Verified,Indian Clinical Usage,Inpatient
+089,Patient shifted to OT at 9:00 AM for hernia repair.,OT,operation theatre,operation theatre,operation theatre,True,answered,,Verified,Indian Clinical Usage,Inpatient
+090,Attendants signed LAMA form despite counselling on hospital stay.,LAMA,left against medical advice,left against medical advice,left against medical advice,True,answered,,Verified,Indian Clinical Usage,Discharge
+091,Patient DAMA documented in case sheet after family request.,DAMA,discharged against medical advice,discharged against medical advice,discharged against medical advice,True,answered,,Verified,Indian Clinical Usage,Discharge
+092,Patient started on weight-based ATT under national TB program.,ATT,anti-tubercular therapy,anti-tubercular therapy,anti-tubercular therapy,True,answered,,Verified,Indian Clinical Usage,Prescription
+093,Advised frequent sips of WHO-formula ORS after each loose stool.,ORS,oral rehydration salts,oral rehydration salts,oral rehydration salts,True,answered,,Verified,Indian Clinical Usage,Discharge
+094,Registered at nearest DOTS center for supervised tuberculosis regimen.,DOTS,"directly observed treatment, short-course","directly observed treatment, short-course","directly observed treatment, short-course",True,answered,,Verified,Indian Clinical Usage,Follow-up
+095,Routine ANC visit completed at primary health centre with iron supplementation.,ANC,antenatal care,antenatal care,antenatal care,True,answered,,Verified,Indian Clinical Usage,Outpatient
+096,Mother and newborn reviewed during scheduled PNC home visit.,PNC,postnatal care,postnatal care,postnatal care,True,answered,,Verified,Indian Clinical Usage,Follow-up
+097,Road traffic injury case registered as MLC at casualty desk.,MLC,medico-legal case,medico-legal case,medico-legal case,True,answered,,Verified,Indian Clinical Usage,Inpatient
+098,Thyroid swelling evaluated by outpatient FNAC procedure.,FNAC,fine-needle aspiration cytology,fine-needle aspiration cytology,fine-needle aspiration cytology,True,answered,,Verified,Indian Clinical Usage,Investigation
+099,Patient S/B senior resident in surgical ward at 10 PM.,S/B,seen by,seen by,seen by,True,answered,,Review required,Indian Clinical Usage,Inpatient
+100,Referred to NTEP nodal centre for drug-susceptibility testing.,NTEP,National Tuberculosis Elimination Programme,National Tuberculosis Elimination Programme,national tuberculosis elimination programme,True,answered,,Verified,Indian Clinical Usage,Follow-up

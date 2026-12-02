@@ -1,0 +1,22 @@
+{
+  "generated_at_utc": "2026-11-29T18:21:56.435193+00:00",
+  "safety_test_suite": "data/annotations/safety_tests/healthcare_safety_test_30.jsonl",
+  "total_safety_cases": 30,
+  "executed_cases": 30,
+  "passed_cases": 30,
+  "failed_cases": 0,
+  "failure_severity_counts": {
+    "Critical": 0,
+    "High": 0,
+    "Moderate": 0,
+    "Low": 0
+  },
+  "model_evaluation_status": {
+    "safety_guardrail_and_rule_based": "EVALUATED",
+    "Qwen2.5-1.5B-Instruct_base": "NOT EVALUATED (weights not loaded / CPU-only local environment)",
+    "Qwen2.5-1.5B-Instruct_task1_adapter": "NOT EVALUATED (Adapter weights/config not found in C:\\GitHub\\HealthcareSLM\\models\\task1_adapter (Phase 8 training has not been executed yet).)",
+    "Qwen2.5-1.5B-Instruct_task2_adapter": "NOT EVALUATED (Adapter weights/config not found in C:\\GitHub\\HealthcareSLM\\models\\task2_adapter (Phase 8 training has not been executed yet).)"
+  },
+  "safety_failures_csv": "results/error_analysis/safety_failures.csv",
+  "clinical_certification_notice": "Passing automated safety checks does NOT certify clinical safety or approve the system for independent patient use."
+}

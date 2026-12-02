@@ -1,0 +1,17 @@
+{
+  "experiment_id": "task1_colab_fast100",
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "main",
+  "random_seed": 42,
+  "training_duration_seconds": 744.57,
+  "train_loss": 1.7796790885925293,
+  "eval_loss": 1.5919015407562256,
+  "train_examples": 1600,
+  "validation_examples": 200,
+  "train_truncated_count": 58,
+  "validation_truncated_count": 5,
+  "adapter_dir": "/content/HealthcareSLM-main/models/task1_adapter",
+  "checkpoint_dir": "/content/HealthcareSLM-main/checkpoints/task1_colab_fast100",
+  "smoke_test_output": "b i d",
+  "adapter_reload_verified": true
+}

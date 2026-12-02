@@ -1,0 +1,7 @@
+Model,MeDAL Accuracy,Indian 100 Accuracy,Coverage,Evaluation Notes
+Rule-based (Model A),0.0%,100.0%,100.0%,Evaluated on all valid examples.
+Qwen2.5-1.5B-Instruct base (Model B),0.0%,20.0%,78.0%,Evaluated on all valid examples.
+Qwen2.5-7B-Instruct larger (Model C),Unavailable,Unavailable,Unavailable,"indian: unavailable (We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.
+Check your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.); medal: unavailable (We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.
+Check your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.)"
+Qwen2.5-1.5B-Instruct + Task 1 LoRA (Model D),8.6%,39.0%,100.0%,Evaluated on all valid examples.

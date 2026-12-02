@@ -1,0 +1,7 @@
+{
+  "cuda_available": true,
+  "device_name": "Tesla T4",
+  "allocated_mb": 1647.19,
+  "reserved_mb": 8900.0,
+  "max_allocated_mb": 4119.93
+}

@@ -1,0 +1,70 @@
+{
+  "generated_at_utc": "2026-12-02T18:57:48.949903+00:00",
+  "target_vram_limit_mb": 8192.0,
+  "hardware_summary": {
+    "generated_at_utc": "2026-12-02T18:57:11.656737+00:00",
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python_version": "3.13.16",
+    "cpu_cores": 2,
+    "system_ram_gb": 12.67,
+    "available_disk_space_gb": 106.06,
+    "torch_version": "2.14.1+cu130",
+    "cuda_available": true,
+    "cuda_version": "13.0",
+    "gpu_name": "Tesla T4",
+    "gpu_vram_gb": 14.56,
+    "bitsandbytes_available": true,
+    "bitsandbytes_version": "0.50.2",
+    "transformers_version": "4.57.6",
+    "peft_version": "0.22.0",
+    "trl_version": "1.19.0",
+    "accelerate_version": "1.16.0",
+    "datasets_version": "5.0.1",
+    "qlora_training_ready_locally": true
+  },
+  "configurations": [
+    {
+      "configuration": "Qwen2.5-1.5B-Instruct (base)",
+      "quantization": "4-bit NF4",
+      "status": "PASS",
+      "load_time_seconds": 13.242,
+      "vram_before_mb": 0.0,
+      "vram_after_load_mb": 1101.68,
+      "peak_vram_mb": 1472.0,
+      "fits_within_8gb": "PASS",
+      "reason": "Measured peak VRAM 1472.0 MB vs 8192.0 MB limit."
+    },
+    {
+      "configuration": "Qwen2.5-1.5B-Instruct + Task 1 adapter",
+      "quantization": "4-bit NF4",
+      "status": "PASS",
+      "load_time_seconds": 8.836,
+      "vram_before_mb": 8.13,
+      "vram_after_load_mb": 1178.8,
+      "peak_vram_mb": 1249.43,
+      "fits_within_8gb": "PASS",
+      "reason": "Measured peak VRAM 1249.43 MB vs 8192.0 MB limit."
+    },
+    {
+      "configuration": "Qwen2.5-1.5B-Instruct + Task 2 adapter",
+      "quantization": "4-bit NF4",
+      "status": "NOT TESTED",
+      "vram_before_mb": null,
+      "vram_after_load_mb": null,
+      "peak_vram_mb": null,
+      "fits_within_8gb": "NOT TESTED",
+      "reason": "Local model/adapter weights not present on disk."
+    },
+    {
+      "configuration": "Qwen2.5-7B-Instruct (larger baseline)",
+      "quantization": "4-bit NF4",
+      "status": "NOT TESTED",
+      "vram_before_mb": null,
+      "vram_after_load_mb": null,
+      "peak_vram_mb": null,
+      "fits_within_8gb": "NOT TESTED",
+      "reason": "Local model/adapter weights not present on disk."
+    }
+  ],
+  "overall_8gb_verification_status": "MEASURED"
+}

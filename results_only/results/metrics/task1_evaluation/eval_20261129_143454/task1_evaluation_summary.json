@@ -1,0 +1,72 @@
+{
+  "generated_at_utc": "2026-11-29T14:34:54.195115+00:00",
+  "evaluation_dir": "results/metrics/task1_evaluation/eval_20261129_143454",
+  "hardware": {
+    "os": "Windows-10-10.0.26300-SP0",
+    "python_version": "3.11.9",
+    "cpu_cores": 16,
+    "torch_version": "2.7.1+cpu",
+    "cuda_available": false,
+    "gpu_name": "none"
+  },
+  "adapter_ready": false,
+  "adapter_status_message": "Adapter weights/config not found in C:\\GitHub\\HealthcareSLM\\models\\task1_adapter (Phase 8 training has not been executed yet).",
+  "dataset_validations": {
+    "medal": {
+      "dataset": "medal",
+      "total_examples": 0,
+      "valid": false,
+      "issues": [
+        "Dataset not found: data/splits/task1/internal_test.csv"
+      ]
+    },
+    "indian": {
+      "dataset": "indian",
+      "total_examples": 100,
+      "valid": true,
+      "duplicate_ids": 0,
+      "missing_labels": 0,
+      "issues": [],
+      "columns": {
+        "id": "id",
+        "sentence": "sentence",
+        "abbreviation": "abbreviation",
+        "label": "correct_expansion"
+      }
+    }
+  },
+  "comparison_table": [
+    {
+      "Model": "Rule-based (Model A)",
+      "MeDAL Accuracy": "Unavailable",
+      "Indian 100 Accuracy": "100.0%",
+      "Coverage": "100.0%",
+      "Evaluation Notes": "medal: dataset missing"
+    },
+    {
+      "Model": "Qwen2.5-1.5B-Instruct base (Model B)",
+      "MeDAL Accuracy": "Unavailable",
+      "Indian 100 Accuracy": "Unavailable",
+      "Coverage": "Unavailable",
+      "Evaluation Notes": "Model weights not loaded locally (pass --run-models with weights/GPU).; medal: dataset missing"
+    },
+    {
+      "Model": "Qwen2.5-7B-Instruct larger (Model C)",
+      "MeDAL Accuracy": "Unavailable",
+      "Indian 100 Accuracy": "Unavailable",
+      "Coverage": "Unavailable",
+      "Evaluation Notes": "Model weights not loaded locally (pass --run-models with weights/GPU).; medal: dataset missing"
+    },
+    {
+      "Model": "Qwen2.5-1.5B-Instruct + Task 1 LoRA (Model D)",
+      "MeDAL Accuracy": "Unavailable",
+      "Indian 100 Accuracy": "Unavailable",
+      "Coverage": "Unavailable",
+      "Evaluation Notes": "Adapter weights/config not found in C:\\GitHub\\HealthcareSLM\\models\\task1_adapter (Phase 8 training has not been executed yet).; medal: dataset missing"
+    }
+  ],
+  "saved_prediction_files": [
+    "results/metrics/task1_evaluation/eval_20261129_143454/indian_predictions_rule_based.csv"
+  ],
+  "clinician_validation_notice": "The 100-item Indian test set has not yet undergone independent clinician validation."
+}

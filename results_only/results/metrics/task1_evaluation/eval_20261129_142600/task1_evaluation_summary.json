@@ -1,0 +1,106 @@
+{
+  "run_id": "eval_20261129_142600",
+  "generated_at_utc": "2026-11-29T14:26:00.245277+00:00",
+  "adapter_ready": false,
+  "hardware": {
+    "os": "Windows-10-10.0.26300-SP0",
+    "python_version": "3.11.9",
+    "cpu_cores": 16,
+    "torch_version": "2.7.1+cpu",
+    "cuda_available": false,
+    "gpu_name": "none"
+  },
+  "dataset_validations": {
+    "medal": {
+      "valid": false,
+      "reason": "File not found: C:\\GitHub\\HealthcareSLM\\data\\splits\\task1\\internal_test.csv"
+    },
+    "indian": {
+      "valid": true,
+      "total_rows": 100,
+      "duplicate_ids": 0,
+      "missing_labels": 0,
+      "issues": [],
+      "columns": {
+        "id": "id",
+        "sentence": "sentence",
+        "abbreviation": "abbreviation",
+        "label": "correct_expansion"
+      }
+    }
+  },
+  "comparison_table": [
+    {
+      "Model": "Rule-based",
+      "MeDAL Accuracy": "Unavailable",
+      "Indian 100 Accuracy": "100.0%",
+      "Coverage": "100.0%",
+      "Evaluation Notes": "medal: dataset missing"
+    },
+    {
+      "Model": "Qwen 1.5B base",
+      "MeDAL Accuracy": "Unavailable",
+      "Indian 100 Accuracy": "Unavailable",
+      "Coverage": "Unavailable",
+      "Evaluation Notes": "Not run locally (pass --run-models with weights/GPU); medal: dataset missing"
+    },
+    {
+      "Model": "Larger model (Qwen 7B)",
+      "MeDAL Accuracy": "Unavailable",
+      "Indian 100 Accuracy": "Unavailable",
+      "Coverage": "Unavailable",
+      "Evaluation Notes": "Not run locally (pass --run-models with weights/GPU); medal: dataset missing"
+    },
+    {
+      "Model": "Qwen 1.5B fine-tuned",
+      "MeDAL Accuracy": "Unavailable",
+      "Indian 100 Accuracy": "Unavailable",
+      "Coverage": "Unavailable",
+      "Evaluation Notes": "Task 1 LoRA adapter not trained/found in models/task1_adapter/; medal: dataset missing"
+    }
+  ],
+  "detailed_metrics": {
+    "rule_based": {
+      "indian": {
+        "total_examples": 100,
+        "valid_examples": 100,
+        "correct_predictions": 100,
+        "incorrect_predictions": 0,
+        "uncertain_abstained_predictions": 0,
+        "invalid_empty_predictions": 0,
+        "predictions_made": 100,
+        "exact_match_accuracy_pct": 100.0,
+        "coverage_pct": 100.0,
+        "verification_breakdown": {
+          "Verified": {
+            "total_examples": 89,
+            "valid_examples": 89,
+            "correct_predictions": 89,
+            "incorrect_predictions": 0,
+            "uncertain_abstained_predictions": 0,
+            "invalid_empty_predictions": 0,
+            "predictions_made": 89,
+            "exact_match_accuracy_pct": 100.0,
+            "coverage_pct": 100.0
+          },
+          "Review required": {
+            "total_examples": 11,
+            "valid_examples": 11,
+            "correct_predictions": 11,
+            "incorrect_predictions": 0,
+            "uncertain_abstained_predictions": 0,
+            "invalid_empty_predictions": 0,
+            "predictions_made": 11,
+            "exact_match_accuracy_pct": 100.0,
+            "coverage_pct": 100.0
+          }
+        },
+        "total_evaluation_time_seconds": 0.0057,
+        "avg_inference_time_seconds": 5.7e-05
+      }
+    },
+    "base_1_5b": {},
+    "large_model": {},
+    "finetuned": {}
+  }
+}
