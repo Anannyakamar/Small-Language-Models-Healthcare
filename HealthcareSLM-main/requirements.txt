@@ -1,0 +1,18 @@
+# Planned Python dependencies for HealthcareSLM (Phase 1 — not yet installed).
+# Compatibility with Python, CUDA, and the target OS will be verified before installation.
+
+torch
+transformers
+datasets
+accelerate
+peft
+trl
+bitsandbytes
+pandas
+numpy
+scikit-learn
+evaluate
+sentencepiece
+rouge-score
+sacrebleu
+pytest

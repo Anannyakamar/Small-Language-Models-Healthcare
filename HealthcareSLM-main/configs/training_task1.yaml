@@ -1,0 +1,42 @@
+# Training Configuration — Task 1 (Clinical Abbreviation Resolution)
+# Conservative initial experimental settings for 4-bit QLoRA on a small GPU.
+# Note: The 100-item Indian test set is strictly excluded from training and validation.
+
+status: "ready_pending_medal_splits"
+base_model: "Qwen/Qwen2.5-1.5B-Instruct"
+base_model_revision: "main"
+quantization_config: "configs/quantization_config.yaml"
+lora_config: "configs/lora_task1.yaml"
+
+data:
+  train_path: "data/splits/task1/train.csv"
+  validation_path: "data/splits/task1/validation.csv"
+  max_seq_length: 512
+
+output:
+  output_dir: "models/task1_adapter"
+  logging_dir: "logs/task1"
+
+training:
+  per_device_train_batch_size: 2
+  per_device_eval_batch_size: 2
+  gradient_accumulation_steps: 8      # Effective batch size = 16
+  learning_rate: 2.0e-4
+  num_train_epochs: 2
+  warmup_ratio: 0.05
+  weight_decay: 0.01
+  lr_scheduler_type: "cosine"
+  optim: "paged_adamw_8bit"
+  gradient_checkpointing: true
+  fp16: true
+  bf16: false
+  seed: 42
+  logging_steps: 25
+  eval_strategy: "steps"
+  eval_steps: 200
+  save_strategy: "steps"
+  save_steps: 200
+  save_total_limit: 2
+  load_best_model_at_end: true
+  metric_for_best_model: "eval_loss"
+  early_stopping_patience: 3

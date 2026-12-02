@@ -1,0 +1,43 @@
+# Software Environment & Compatibility Specification — Phase 7
+# Target training environment: Google Colab (CUDA GPU) or local 8 GB+ NVIDIA GPU.
+
+python:
+  required_min: "3.10"
+  local_observed: "3.11.9"
+
+cuda:
+  required_for_qlora: true
+  recommended_cuda: "12.1 or 12.4 (Colab GPU runtime)"
+  local_cuda_available: false
+
+dependencies:
+  torch:
+    recommended_gpu: ">=2.2.0"
+    local_observed: "2.7.1+cpu"
+  transformers:
+    recommended: ">=4.41.0,<5.0.0"
+    local_observed: "4.41.1"
+    notes: "Qwen2.5 architecture requires transformers >= 4.37.0."
+  datasets:
+    recommended: ">=2.19.0"
+    local_observed: "not_installed"
+  accelerate:
+    recommended: ">=0.30.0"
+    local_observed: "not_installed"
+  peft:
+    recommended: ">=0.11.0"
+    local_observed: "not_installed"
+  trl:
+    recommended: ">=0.8.6"
+    local_observed: "not_installed"
+  bitsandbytes:
+    recommended: ">=0.43.1"
+    local_observed: "not_installed"
+    notes: "4-bit NF4 QLoRA requires a CUDA GPU (Linux/Colab recommended; Windows support is limited)."
+  sentencepiece:
+    recommended: ">=0.2.0"
+    local_observed: "0.2.0"
+
+compatibility_limitations:
+  - "Local workspace is CPU-only (torch 2.7.1+cpu); 4-bit QLoRA training cannot run locally without a CUDA GPU."
+  - "bitsandbytes, peft, trl, accelerate, and datasets are not installed locally and should be installed in the Colab GPU environment."

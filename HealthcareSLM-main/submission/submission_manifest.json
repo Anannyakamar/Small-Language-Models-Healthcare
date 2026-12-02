@@ -1,0 +1,21 @@
+{
+  "submission_version": "1.0",
+  "generated_at_utc": "2026-11-29T15:26:00+00:00",
+  "project": "Small Language Models — Healthcare: An On-Premise Clinical Documentation Assistant",
+  "fixed_base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "submission_decision": "NOT READY FOR SUBMISSION",
+  "files": [
+    "submission/README.md",
+    "submission/final_research_report.md",
+    "submission/model_card.md",
+    "submission/dataset_documentation.md",
+    "submission/evaluation_summary.md",
+    "submission/safety_assessment.md",
+    "submission/reproducibility_checklist.md",
+    "submission/indian_abbreviation_test_100.csv",
+    "submission/demo_instructions.md",
+    "submission/submission_manifest.json"
+  ],
+  "pdf_export_note": "final_research_report.md retained in Markdown because pandoc, wkhtmltopdf, and weasyprint are not installed locally.",
+  "large_artifacts_policy": "No raw datasets or model weights copied into submission/."
+}

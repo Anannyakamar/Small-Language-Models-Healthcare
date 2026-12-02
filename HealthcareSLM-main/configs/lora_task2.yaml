@@ -1,0 +1,21 @@
+# LoRA Adapter Configuration — Task 2 (Discharge Simplification & Bengali Translation)
+# Separate adapter from Task 1; slightly higher capacity for bilingual generation.
+
+task: "task2_discharge_simplification_and_bengali"
+base_model: "Qwen/Qwen2.5-1.5B-Instruct"
+adapter_output_dir: "models/task2_adapter"
+
+lora:
+  r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  bias: "none"
+  task_type: "CAUSAL_LM"
+  target_modules:
+    - "q_proj"
+    - "k_proj"
+    - "v_proj"
+    - "o_proj"
+    - "gate_proj"
+    - "up_proj"
+    - "down_proj"

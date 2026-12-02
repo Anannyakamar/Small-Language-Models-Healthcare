@@ -1,0 +1,77 @@
+# Baseline Configuration — Phase 6 (No Fine-Tuning)
+# All paths are relative to the project root (configurable via HEALTHCARESLM_ROOT).
+
+random_seed: 42
+
+models:
+  baseline1_small:
+    name: "Qwen/Qwen2.5-1.5B-Instruct"
+    revision: "main"
+    licence: "Apache-2.0"
+    parameter_count: "1.5B"
+    quantization:
+      load_in_4bit: true
+      bnb_4bit_quant_type: "nf4"
+      bnb_4bit_compute_dtype: "float16"
+      bnb_4bit_use_double_quant: true
+    max_input_length: 1024
+    max_output_length: 256
+    batch_size: 1
+    device: "auto"
+
+  baseline2_large:
+    name: "Qwen/Qwen2.5-7B-Instruct"
+    revision: "main"
+    licence: "Apache-2.0"
+    parameter_count: "7B"
+    quantization:
+      load_in_4bit: true
+      bnb_4bit_quant_type: "nf4"
+      bnb_4bit_compute_dtype: "float16"
+      bnb_4bit_use_double_quant: true
+    max_input_length: 1024
+    max_output_length: 256
+    batch_size: 1
+    device: "auto"
+    notes: "Evaluated in GPU environment (e.g., Colab T4/L4/A100); not expected to fit unquantized in 8 GB VRAM."
+
+generation:
+  do_sample: false
+  temperature: 0.0
+  top_p: 1.0
+  max_new_tokens_task1: 48
+  max_new_tokens_task2: 384
+
+prompts:
+  task1_template: |
+    You are a clinical documentation assistant. Identify the exact contextual expansion of the given abbreviation in the sentence below.
+    Do not diagnose or recommend treatment. If the context is insufficient to determine the meaning, respond with: UNCERTAIN.
+    Return only the expansion (or UNCERTAIN).
+
+    Sentence: {sentence}
+    Abbreviation: {abbreviation}
+    Expansion:
+
+  task2_template: |
+    You are a clinical documentation assistant. Rewrite the clinical discharge instructions below into:
+    1. Simple English (approximately age 13 reading level).
+    2. Bengali translation.
+
+    Strict safety rules:
+    - Preserve ALL medication names, numerical doses, units, routes, frequencies, durations, warning signs, and follow-up instructions exactly.
+    - Never invent, calculate, or omit medical information.
+    - If any instruction is unclear or incomplete, preserve the original wording and add [FLAG FOR CLINICIAN REVIEW].
+
+    Clinical Instructions:
+    {discharge_text}
+
+    Respond in JSON with keys: "simple_english", "bengali_translation", "uncertainty_flags".
+
+datasets:
+  task1_medal_internal_test: "data/splits/task1/internal_test.csv"
+  task1_indian_test_100: "data/annotations/indian_abbreviations/indian_abbreviation_test_100.csv"
+  task2_internal_test: "data/splits/task2/internal_test.jsonl"
+
+outputs:
+  baseline_results_csv: "results/metrics/baseline_results.csv"
+  baseline_summary_json: "results/metrics/baseline_summary.json"

@@ -1,0 +1,48 @@
+# Training Configuration Template — Task 2 (Discharge Simplification & Bengali Translation)
+# Status: PENDING — No reviewed aligned English-Bengali training data exists yet.
+# Do NOT launch training until aligned, clinician/bilingual-reviewed data is prepared.
+
+status: "pending_aligned_data"
+base_model: "Qwen/Qwen2.5-1.5B-Instruct"
+base_model_revision: "main"
+quantization_config: "configs/quantization_config.yaml"
+lora_config: "configs/lora_task2.yaml"
+
+data:
+  train_path: "data/splits/task2/train.jsonl"
+  validation_path: "data/splits/task2/validation.jsonl"
+  max_input_length: 512
+  max_output_length: 512
+  max_seq_length: 1024
+  required_outputs:
+    - "simple_english"
+    - "bengali_translation"
+  loss_masking_strategy: "completion_only"  # Compute loss only on assistant response tokens
+
+output:
+  output_dir: "models/task2_adapter"
+  logging_dir: "logs/task2"
+
+training:
+  per_device_train_batch_size: 1
+  per_device_eval_batch_size: 1
+  gradient_accumulation_steps: 16     # Effective batch size = 16
+  learning_rate: 1.5e-4
+  num_train_epochs: 3
+  warmup_ratio: 0.05
+  weight_decay: 0.01
+  lr_scheduler_type: "cosine"
+  optim: "paged_adamw_8bit"
+  gradient_checkpointing: true
+  fp16: true
+  bf16: false
+  seed: 42
+  logging_steps: 20
+  eval_strategy: "steps"
+  eval_steps: 100
+  save_strategy: "steps"
+  save_steps: 100
+  save_total_limit: 2
+  load_best_model_at_end: true
+  metric_for_best_model: "eval_loss"
+  early_stopping_patience: 3
